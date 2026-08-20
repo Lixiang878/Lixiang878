@@ -24,9 +24,8 @@ I build small, inspectable tools at the intersection of physics and machine lear
 | project | what it does | stack |
 |---------|-------------|-------|
 | [Fracture-Flow-Bench](https://github.com/Lixiang878/Fracture-Flow-Bench) | JRC-calibrated aperture synthesis + Reynolds lubrication solver + cubic-law deviation analysis (the validation target sitting upstream of my FNO surrogate) | numpy |
-| [AeroForge-Agent](https://github.com/Lixiang878/AeroForge-Agent) | Offline-first CFD multi-agent workflow: natural-language task -> parametric geometry -> mesh -> OpenFOAM case setup -> solve/monitor -> report (dry-run mode without OpenFOAM) | pydantic, asyncio |
-| [SmartPort-MultiAgent](https://github.com/Lixiang878/smartport-multiagent) | Multi-agent container-terminal scheduling: berth / quay-crane / yard agents over an asyncio message bus + blackboard; FCFS vs NSGA-II vs MIP (GA cuts in-port time ~28% on a 40-vessel case) | pydantic, numpy, matplotlib |
-| [Berth-Scheduler](https://github.com/Lixiang878/Berth-Scheduler) | Berth allocation + quay-crane scheduling: MIP exact, adaptive GA, FCFS baseline. GA cuts in-port time ~50% vs greedy | numpy, scipy |
+| [AeroForge-Agent](https://github.com/Lixiang878/AeroForge-Agent) | CFD multi-agent workflow: NL task -> parametric geometry -> OpenFOAM case generated from scratch -> real steady-RANS solve via a native/WSL runtime bridge, validated on the Ahmed-body benchmark (Cd vs experiment) | pydantic, asyncio |
+| [SmartPort-MultiAgent](https://github.com/Lixiang878/smartport-multiagent) | Multi-agent container-terminal scheduling: berth / quay-crane / yard agents over an asyncio message bus + blackboard; FCFS vs NSGA-II vs MIP(CBC) vs HiGHS-exact + literature benchmarks (absorbed the archived Berth-Scheduler) | pydantic, numpy, matplotlib |
 | [SFT-Data-Auditor](https://github.com/Lixiang878/SFT-Data-Auditor) | Pluggable rule engine that audits LLM SFT training data and attributes each Bad Case to the rule that caught it | stdlib |
 | [FNO-Flow-Prediction](https://github.com/Lixiang878/FNO-Flow-Prediction) | FNO vs UNet for parametric PDEs (1D Burgers): resolution-invariance, zero-dep core | numpy (+optional torch) |
 | [LLM-Eval-Harness](https://github.com/Lixiang878/LLM-Eval-Harness) | Lightweight LLM evaluation: multi-model comparison, LLM-as-Judge, Bad Case attribution | stdlib |
